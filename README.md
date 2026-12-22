@@ -1,58 +1,65 @@
 # AI Engineering Micro Projects
 
-A collection of small, hands-on Python projects focused on developing practical software engineering skills for AI application development.
+A collection of small, hands-on Python projects focused on practical software engineering building blocks used in AI applications.
 
-This repository is my learning space for building engineering fundamentals through incremental projects, with an emphasis on clean code, modular design, automated testing, and maintainable Python applications.
-
-## Objectives
-
-- Strengthen Python programming and software engineering fundamentals.
-- Build modular and reusable application components.
-- Practise input validation, error handling, and edge-case management.
-- Write automated tests using pytest.
-- Understand project structure and dependency management.
-- Apply CI workflows to validate code changes.
+The projects emphasise readable functions, input validation, edge-case handling, automated tests, and reproducible development.
 
 ## Projects
 
 ### 1. Text Cleaner
+**File:** `src/text_cleaner.py`
 
-A Python utility for cleaning and normalising text input.
+Normalises whitespace in text:
+- Removes leading and trailing whitespace.
+- Replaces repeated spaces, tabs, and newlines with a single space.
+- Rejects non-string inputs.
 
-**Focus areas:**
-- Text preprocessing and normalisation.
-- Handling whitespace and formatting.
-- Input validation.
-- Reusable Python functions.
-- Unit testing with pytest.
+### 2. Text Chunker
+**File:** `src/text_chunker.py`
 
-*Add the exact functionality and examples implemented in the source code.*
+Splits text into word-based chunks with configurable overlap:
+- Controls chunk size and overlap in words.
+- Normalises whitespace before splitting.
+- Validates chunk size and overlap parameters.
+- Useful for exploring how documents can be divided before retrieval in a RAG pipeline.
+
+### 3. Cosine Similarity
+**File:** `src/cosine_similarity.py`
+
+Calculates cosine similarity between two numeric vectors:
+- Uses the dot product and vector magnitudes.
+- Supports list and tuple inputs.
+- Validates dimensions and numeric values.
+- Handles empty and zero vectors explicitly.
 
 ## Technology Stack
 
 | Area | Technology |
 |---|---|
-| Language | Python |
+| Language | Python 3.13+ |
 | Testing | pytest |
-| Test Coverage | pytest-cov |
-| Dependency Management | uv |
-| Project Configuration | pyproject.toml |
-| CI/CD | GitHub Actions |
-| Version Control | Git, GitHub |
+| Test coverage | pytest-cov |
+| Dependency management | uv |
+| CI | GitHub Actions |
+| Version control | Git and GitHub |
+
+The utilities use the Python standard library; pytest and pytest-cov are development dependencies.
 
 ## Project Structure
 
 ```text
 ai-engineering-micro-projects/
-│
 ├── src/
-│   └── text_cleaner/
-│
+│   ├── text_cleaner.py
+│   ├── text_chunker.py
+│   └── cosine_similarity.py
 ├── tests/
-│
+│   ├── test_text_cleaner.py
+│   ├── test_text_chunker.py
+│   └── test_cosine_similarity.py
 ├── .github/
 │   └── workflows/
-│
+│       └── tests.yml
 ├── pyproject.toml
 ├── uv.lock
 └── README.md
@@ -61,69 +68,45 @@ ai-engineering-micro-projects/
 ## Getting Started
 
 ### Prerequisites
+- Python 3.13 or newer
+- [uv](https://docs.astral.sh/uv/)
 
-- Python 3.13 or a compatible version supported by the project.
-- uv package manager.
-- Git.
-
-### Clone the Repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/jacobmathew627/ai-engineering-micro-projects.git
-
 cd ai-engineering-micro-projects
 ```
 
-### Install Dependencies
+### Install development dependencies
 
 ```bash
-uv sync --all-groups
+uv sync --group dev
 ```
 
-### Run Tests
+### Run the tests
 
 ```bash
 uv run pytest
 ```
 
-### Run Tests with Coverage
+### Run tests with coverage
 
 ```bash
-uv run pytest --cov
+uv run pytest --cov=src --cov-report=term-missing
 ```
 
-*Adjust these commands to match the dependency groups and pytest configuration in pyproject.toml.*
+## Development Principles
 
-## Development Practices
-
-This repository emphasises:
-
-- Small, focused projects.
-- Separation of application code and tests.
-- Readable and maintainable Python code.
-- Test-driven development where appropriate.
-- Automated validation through GitHub Actions.
-- Reproducible dependency management.
-
-## Learning Roadmap
-
-Planned areas of exploration:
-
-- Python fundamentals and advanced language features.
-- Text processing and data validation.
-- API development with FastAPI.
-- Asynchronous programming.
-- Working with external APIs.
-- Embeddings and semantic search.
-- Retrieval-Augmented Generation (RAG).
-- LLM integration and evaluation.
-- Automated testing and CI/CD.
-
-Projects will be added incrementally as they are implemented and tested.
+- Keep each utility focused on one responsibility.
+- Validate inputs and handle edge cases explicitly.
+- Keep reusable logic separate from tests.
+- Add tests for normal cases and invalid inputs.
+- Use the CI workflow to run the test suite on pushes and pull requests.
 
 ## Author
 
 **Jacob Mathew**
 
-- GitHub: https://github.com/jacobmathew627
-- LinkedIn: https://www.linkedin.com/in/jacobmathew627/
+- [GitHub](https://github.com/jacobmathew627)
+- [LinkedIn](https://www.linkedin.com/in/jacobmathew627/)
