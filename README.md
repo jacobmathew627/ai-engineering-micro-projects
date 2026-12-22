@@ -1,115 +1,129 @@
 # AI Engineering Micro Projects
 
-A hands-on repository for learning and applying **AI Engineering concepts through small, practical Python projects**.
+A collection of small, hands-on Python projects focused on developing practical software engineering skills for AI application development.
 
-The goal is to develop strong foundations in Python-based AI application development while following real-world software engineering practices such as modular code organization, automated testing, dependency management, and CI/CD.
+This repository is my learning space for building engineering fundamentals through incremental projects, with an emphasis on clean code, modular design, automated testing, and maintainable Python applications.
 
-## 🎯 Objectives
+## Objectives
 
-- Build practical Python applications through incremental projects.
-- Develop clean, modular, and maintainable code.
-- Practice writing automated tests using Pytest.
-- Understand software development workflows and CI/CD.
-- Gradually explore AI Engineering concepts and application development.
+- Strengthen Python programming and software engineering fundamentals.
+- Build modular and reusable application components.
+- Practise input validation, error handling, and edge-case management.
+- Write automated tests using pytest.
+- Understand project structure and dependency management.
+- Apply CI workflows to validate code changes.
 
-## 🧪 Current Project
+## Projects
 
-### Text Cleaner
+### 1. Text Cleaner
 
-A Python micro-project focused on text processing and cleaning.
+A Python utility for cleaning and normalising text input.
 
-This project is part of an incremental approach to building reusable Python utilities and developing good software engineering practices.
+**Focus areas:**
+- Text preprocessing and normalisation.
+- Handling whitespace and formatting.
+- Input validation.
+- Reusable Python functions.
+- Unit testing with pytest.
 
-*Refer to the source code and tests for the implemented functionality.*
+*Add the exact functionality and examples implemented in the source code.*
 
-## 🛠️ Tech Stack
+## Technology Stack
 
-| Technology | Purpose |
+| Area | Technology |
 |---|---|
-| Python 3.13+ | Application development |
-| Pytest | Automated testing |
-| pytest-cov | Test coverage |
-| uv | Python dependency and environment management |
-| Git & GitHub | Version control |
-| GitHub Actions | CI/CD automation |
+| Language | Python |
+| Testing | pytest |
+| Test Coverage | pytest-cov |
+| Dependency Management | uv |
+| Project Configuration | pyproject.toml |
+| CI/CD | GitHub Actions |
+| Version Control | Git, GitHub |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ai-engineering-micro-projects/
 │
+├── src/
+│   └── text_cleaner/
+│
+├── tests/
+│
 ├── .github/
-│   └── workflows/       # GitHub Actions workflows
+│   └── workflows/
 │
-├── src/                 # Application source code
-│
-├── tests/               # Automated tests
-│
-├── pyproject.toml       # Project configuration
-├── uv.lock              # Locked dependencies
-└── .gitignore
+├── pyproject.toml
+├── uv.lock
+└── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Python 3.13 or later
-- uv package manager
-- Git
+- Python 3.13 or a compatible version supported by the project.
+- uv package manager.
+- Git.
 
-### 1. Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/jacobmathew627/ai-engineering-micro-projects.git
+
 cd ai-engineering-micro-projects
 ```
 
-### 2. Install dependencies
+### Install Dependencies
 
 ```bash
-uv sync --group dev
+uv sync --all-groups
 ```
 
-### 3. Run automated tests
+### Run Tests
 
 ```bash
 uv run pytest
 ```
 
-### 4. Run tests with coverage
+### Run Tests with Coverage
 
 ```bash
 uv run pytest --cov
 ```
 
-## ⚙️ Development Practices
+*Adjust these commands to match the dependency groups and pytest configuration in pyproject.toml.*
 
-This repository emphasizes:
+## Development Practices
 
-- Modular Python project structure.
-- Automated testing and test coverage.
-- Dependency management and reproducible environments.
-- Version control using Git.
-- Continuous integration using GitHub Actions.
+This repository emphasises:
 
-## 🌱 Roadmap
+- Small, focused projects.
+- Separation of application code and tests.
+- Readable and maintainable Python code.
+- Test-driven development where appropriate.
+- Automated validation through GitHub Actions.
+- Reproducible dependency management.
 
-- Expand the collection with additional Python micro-projects.
-- Explore text processing and NLP fundamentals.
-- Introduce LLM API integrations.
-- Experiment with embeddings and semantic search.
-- Build practical Retrieval-Augmented Generation (RAG) applications.
-- Explore AI application evaluation and reliability.
+## Learning Roadmap
 
-## 👨‍💻 Author
+Planned areas of exploration:
+
+- Python fundamentals and advanced language features.
+- Text processing and data validation.
+- API development with FastAPI.
+- Asynchronous programming.
+- Working with external APIs.
+- Embeddings and semantic search.
+- Retrieval-Augmented Generation (RAG).
+- LLM integration and evaluation.
+- Automated testing and CI/CD.
+
+Projects will be added incrementally as they are implemented and tested.
+
+## Author
 
 **Jacob Mathew**
 
-B.Tech – Computer Science and Engineering (Artificial Intelligence)
-
-[GitHub Profile](https://github.com/jacobmathew627)
-
----
-
-*Learning AI Engineering through practical implementation, experimentation, and continuous improvement.*
+- GitHub: https://github.com/jacobmathew627
+- LinkedIn: https://www.linkedin.com/in/jacobmathew627/
